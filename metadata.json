@@ -1,0 +1,6 @@
+{
+  "name": "Black Stage Preview",
+  "description": "A fixed-size 960x640 black preview interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
